@@ -5,7 +5,7 @@
 # FieldName : "Date|Close"
 # FieldType : "Int|Decimal"
 # TypeKLine : Day
-# Count : 3081
+# Count : 3082
 # Symbol : sz399303
 # SecuCode : sz399303
 # USC : sz399303
@@ -3096,3 +3096,4 @@
 20261126|7328.403
 20261127|7940.411
 20261130|8311.422
+20261201|8196.323
