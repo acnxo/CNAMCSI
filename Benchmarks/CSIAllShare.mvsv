@@ -5,7 +5,7 @@
 # FieldName : "Date|Close"
 # FieldType : "Int|Decimal"
 # TypeKLine : Day
-# Count : 5326
+# Count : 5327
 # Symbol : 000985
 # SecuCode : 000985
 # USC : 000985
@@ -5341,3 +5341,4 @@
 20261202|5073.08
 20261203|5073.81
 20261204|4945.42
+20261207|4903.15
