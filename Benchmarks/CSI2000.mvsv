@@ -5,7 +5,7 @@
 # FieldName : "Date|Close"
 # FieldType : "Int|Decimal"
 # TypeKLine : Day
-# Count : 3146
+# Count : 3147
 # Symbol : 932000
 # SecuCode : 932000
 # USC : 932000
@@ -3161,3 +3161,4 @@
 20261204|2533.96
 20261207|2482.58
 20261208|2582.83
+20261209|2554.6
