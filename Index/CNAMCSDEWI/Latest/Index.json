@@ -1,39 +1,39 @@
 {
  "code": "CNAMCSDEWI",
  "name": "中证微盘股日频等权指数",
- "trade_date": "2026-11-16",
- "point": 90318.088746,
- "prev_point": 91915.927658,
- "ret": -0.0173837,
- "cum_return": 89.31808875,
+ "trade_date": "2026-12-17",
+ "point": 85020.054949,
+ "prev_point": 90318.088746,
+ "ret": -0.05865972,
+ "cum_return": 84.02005495,
  "base_date": "2004-12-31",
  "data_start": "2004-12-31",
  "base_point": 1000.0,
  "components": 400,
- "eligible_count": 3044,
+ "eligible_count": 3049,
  "weight_mode": "equal",
  "rebalance": "daily",
- "border_mcap": 2815000000.0,
- "next_mcap": 2817000000.0,
+ "border_mcap": 2660000000.0,
+ "next_mcap": 2662000000.0,
  "skipped": {
-  "st": 376,
-  "halted": 68,
-  "new_listing": 5
+  "st": 375,
+  "halted": 66,
+  "new_listing": 3
  },
  "mode": "changes",
  "portfolio": {
-  "cash": 54412986.47,
-  "market_value": 117181198.0,
-  "total_asset": 171594184.47,
+  "cash": 53977153.65,
+  "market_value": 110752323.0,
+  "total_asset": 164729476.65,
   "holdings_count": 400,
-  "plan_orders": 28,
+  "plan_orders": 78,
   "plan_meta": {
    "mode": "changes",
-   "entries": 14,
-   "exits": 14,
-   "cash_after_est": 54407146.52
+   "entries": 39,
+   "exits": 39,
+   "cash_after_est": 54304715.7
   },
-  "executed_orders": 24
+  "executed_orders": 28
  },
  "scan": {
   "pages": 0,
@@ -42,28 +42,32 @@
   "scanned": 3493
  },
  "http": {
-  "requests": 8,
-  "attempts": 12,
-  "bytes": 3267944,
-  "bytes_mb": 3.117,
+  "requests": 9,
+  "attempts": 10,
+  "bytes": 3288276,
+  "bytes_mb": 3.136,
   "hosts": {
    "qt.gtimg.cn": {
     "requests": 5,
-    "bytes": 1696081
+    "bytes": 1696254
    },
    "push2his.eastmoney.com": {
     "requests": 1,
-    "bytes": 27330
+    "bytes": 27997
    },
    "query.sse.com.cn": {
     "requests": 1,
-    "bytes": 951469
+    "bytes": 951490
    },
    "www.cninfo.com.cn": {
     "requests": 1,
-    "bytes": 593064
+    "bytes": 593815
+   },
+   "1.push2.eastmoney.com": {
+    "requests": 1,
+    "bytes": 18720
    }
   }
  },
- "generated_at": "2026-11-16T21:34:51+0800"
+ "generated_at": "2026-12-17T22:36:26+0800"
 }
