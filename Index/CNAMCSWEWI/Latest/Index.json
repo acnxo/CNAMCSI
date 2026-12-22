@@ -1,73 +1,64 @@
 {
  "code": "CNAMCSWEWI",
  "name": "中证微盘股周频等权指数",
- "trade_date": "2026-12-18",
- "point": 85828.172638,
- "prev_point": 85706.867423,
- "ret": 0.00141535,
- "cum_return": 84.82817264,
+ "trade_date": "2026-12-22",
+ "point": 86603.535767,
+ "prev_point": 85828.172638,
+ "ret": 0.0090339,
+ "cum_return": 85.60353577,
  "base_date": "2004-12-31",
  "data_start": "2004-12-31",
  "base_point": 1000.0,
  "components": 400,
- "eligible_count": 3050,
+ "eligible_count": null,
  "weight_mode": "equal",
  "rebalance": "weekly",
- "border_mcap": 2652000000.0,
- "next_mcap": 2652000000.0,
- "skipped": {
-  "st": 375,
-  "halted": 66,
-  "new_listing": 2
- },
+ "border_mcap": null,
+ "next_mcap": null,
+ "skipped": null,
  "mode": "changes",
  "portfolio": {
-  "cash": 36016687.05,
-  "market_value": 71217193.0,
-  "total_asset": 107233880.05,
+  "cash": 35879578.15,
+  "market_value": 71892648.0,
+  "total_asset": 107772226.15,
   "holdings_count": 400,
-  "plan_orders": 82,
-  "plan_meta": {
-   "mode": "changes",
-   "entries": 41,
-   "exits": 41,
-   "cash_after_est": 35918546.11
-  },
-  "executed_orders": 0
+  "plan_orders": 0,
+  "plan_meta": {},
+  "executed_orders": 82
  },
  "scan": {
   "pages": 0,
   "stock_list": "refreshed",
-  "codes": 3499,
+  "codes": 3500,
   "scanned": 3493
  },
  "http": {
   "requests": 9,
   "attempts": 9,
-  "bytes": 3285815,
-  "bytes_mb": 3.134,
+  "bytes": 3288725,
+  "bytes_mb": 3.136,
   "hosts": {
    "qt.gtimg.cn": {
     "requests": 5,
-    "bytes": 1693739
+    "bytes": 1696395
    },
    "push2his.eastmoney.com": {
     "requests": 1,
-    "bytes": 28026
+    "bytes": 28084
    },
    "query.sse.com.cn": {
     "requests": 1,
-    "bytes": 951491
+    "bytes": 951494
    },
    "www.cninfo.com.cn": {
     "requests": 1,
-    "bytes": 593815
+    "bytes": 594002
    },
    "82.push2.eastmoney.com": {
     "requests": 1,
-    "bytes": 18744
+    "bytes": 18750
    }
   }
  },
- "generated_at": "2026-12-18T22:20:22+0800"
+ "generated_at": "2026-12-22T23:16:56+0800"
 }

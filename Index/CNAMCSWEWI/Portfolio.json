@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-18",
- "cash": 36016687.05,
+ "as_of": "2026-12-22",
+ "cash": 35879578.15,
  "holdings": [
   {
    "code": "000014",
@@ -8,13 +8,6 @@
    "shares": 21800,
    "cost": 12.721399,
    "last_price": 12.72
-  },
-  {
-   "code": "000068",
-   "name": "华控赛格",
-   "shares": 99700,
-   "cost": 2.82031,
-   "last_price": 2.82
   },
   {
    "code": "000153",
@@ -73,18 +66,18 @@
    "last_price": 5.65
   },
   {
+   "code": "000554",
+   "name": "泰山石油",
+   "shares": 48300,
+   "cost": 5.590615,
+   "last_price": 5.59
+  },
+  {
    "code": "000565",
    "name": "渝三峡Ａ",
    "shares": 38300,
    "cost": 7.700847,
    "last_price": 7.7
-  },
-  {
-   "code": "000573",
-   "name": "粤宏远Ａ",
-   "shares": 49300,
-   "cost": 4.510496,
-   "last_price": 4.51
   },
   {
    "code": "000586",
@@ -164,6 +157,13 @@
    "last_price": 13.1
   },
   {
+   "code": "000698",
+   "name": "沈阳化工",
+   "shares": 83200,
+   "cost": 3.260359,
+   "last_price": 3.26
+  },
+  {
    "code": "000702",
    "name": "正虹科技",
    "shares": 26700,
@@ -185,13 +185,6 @@
    "last_price": 5.96
   },
   {
-   "code": "000715",
-   "name": "中兴商业",
-   "shares": 43900,
-   "cost": 6.290692,
-   "last_price": 6.29
-  },
-  {
    "code": "000757",
    "name": "浩物股份",
    "shares": 47400,
@@ -206,25 +199,18 @@
    "last_price": 4.19
   },
   {
+   "code": "000802",
+   "name": "北京文化",
+   "shares": 82400,
+   "cost": 3.300363,
+   "last_price": 3.3
+  },
+  {
    "code": "000809",
    "name": "和展能源",
    "shares": 73100,
    "cost": 3.660403,
    "last_price": 3.66
-  },
-  {
-   "code": "000812",
-   "name": "陕西金叶",
-   "shares": 60700,
-   "cost": 4.690516,
-   "last_price": 4.69
-  },
-  {
-   "code": "000820",
-   "name": "神雾节能",
-   "shares": 45100,
-   "cost": 4.290472,
-   "last_price": 4.29
   },
   {
    "code": "000856",
@@ -239,13 +225,6 @@
    "shares": 40200,
    "cost": 7.350808,
    "last_price": 7.35
-  },
-  {
-   "code": "000910",
-   "name": "大亚圣象",
-   "shares": 53600,
-   "cost": 5.280581,
-   "last_price": 5.28
   },
   {
    "code": "000926",
@@ -288,13 +267,6 @@
    "shares": 44400,
    "cost": 6.230685,
    "last_price": 6.23
-  },
-  {
-   "code": "000978",
-   "name": "桂林旅游",
-   "shares": 46100,
-   "cost": 6.110672,
-   "last_price": 6.11
   },
   {
    "code": "000985",
@@ -346,11 +318,11 @@
    "last_price": 17.71
   },
   {
-   "code": "001230",
-   "name": "劲旅环境",
-   "shares": 18600,
-   "cost": 15.011651,
-   "last_price": 15.01
+   "code": "001225",
+   "name": "和泰机电",
+   "shares": 9500,
+   "cost": 28.633149,
+   "last_price": 28.63
   },
   {
    "code": "001231",
@@ -367,13 +339,6 @@
    "last_price": 24.0
   },
   {
-   "code": "001239",
-   "name": "永达股份",
-   "shares": 23600,
-   "cost": 11.961316,
-   "last_price": 11.96
-  },
-  {
    "code": "001255",
    "name": "博菲电气",
    "shares": 7700,
@@ -386,13 +351,6 @@
    "shares": 13700,
    "cost": 21.162328,
    "last_price": 21.16
-  },
-  {
-   "code": "001259",
-   "name": "利仁科技",
-   "shares": 6900,
-   "cost": 43.084739,
-   "last_price": 43.08
   },
   {
    "code": "001260",
@@ -421,6 +379,13 @@
    "shares": 15200,
    "cost": 18.282011,
    "last_price": 18.28
+  },
+  {
+   "code": "001299",
+   "name": "美能能源",
+   "shares": 31800,
+   "cost": 8.360919,
+   "last_price": 8.36
   },
   {
    "code": "001300",
@@ -479,20 +444,6 @@
    "last_price": 16.81
   },
   {
-   "code": "001367",
-   "name": "海森药业",
-   "shares": 15100,
-   "cost": 18.522037,
-   "last_price": 18.52
-  },
-  {
-   "code": "001368",
-   "name": "通达创智",
-   "shares": 11900,
-   "cost": 22.872516,
-   "last_price": 22.87
-  },
-  {
    "code": "001373",
    "name": "翔腾新材",
    "shares": 4300,
@@ -514,6 +465,13 @@
    "last_price": 24.95
   },
   {
+   "code": "001396",
+   "name": "誉帆科技",
+   "shares": 11000,
+   "cost": 24.982748,
+   "last_price": 24.98
+  },
+  {
    "code": "002012",
    "name": "凯恩股份",
    "shares": 44100,
@@ -521,11 +479,25 @@
    "last_price": 6.81
   },
   {
+   "code": "002021",
+   "name": "中捷资源",
+   "shares": 130100,
+   "cost": 2.380262,
+   "last_price": 2.38
+  },
+  {
    "code": "002022",
    "name": "科华生物",
    "shares": 52700,
    "cost": 5.430597,
    "last_price": 5.43
+  },
+  {
+   "code": "002066",
+   "name": "瑞泰科技",
+   "shares": 25500,
+   "cost": 10.901199,
+   "last_price": 10.9
   },
   {
    "code": "002069",
@@ -605,13 +577,6 @@
    "last_price": 18.8
   },
   {
-   "code": "002186",
-   "name": "全 聚 德",
-   "shares": 29900,
-   "cost": 9.151006,
-   "last_price": 9.15
-  },
-  {
    "code": "002188",
    "name": "中天服务",
    "shares": 20000,
@@ -661,13 +626,6 @@
    "last_price": 1.43
   },
   {
-   "code": "002248",
-   "name": "华东数控",
-   "shares": 29000,
-   "cost": 9.861084,
-   "last_price": 9.86
-  },
-  {
    "code": "002253",
    "name": "川大智胜",
    "shares": 16500,
@@ -680,6 +638,13 @@
    "shares": 74000,
    "cost": 3.770415,
    "last_price": 3.77
+  },
+  {
+   "code": "002269",
+   "name": "美邦服饰",
+   "shares": 288200,
+   "cost": 0.760084,
+   "last_price": 0.76
   },
   {
    "code": "002278",
@@ -724,11 +689,32 @@
    "last_price": 4.69
   },
   {
+   "code": "002355",
+   "name": "兴民智通",
+   "shares": 73200,
+   "cost": 3.760414,
+   "last_price": 3.76
+  },
+  {
+   "code": "002356",
+   "name": "鹏飞绿能",
+   "shares": 146400,
+   "cost": 1.890208,
+   "last_price": 1.89
+  },
+  {
    "code": "002363",
    "name": "隆基机械",
    "shares": 35600,
    "cost": 8.140896,
    "last_price": 8.14
+  },
+  {
+   "code": "002374",
+   "name": "中锐股份",
+   "shares": 113500,
+   "cost": 2.370261,
+   "last_price": 2.37
   },
   {
    "code": "002377",
@@ -743,6 +729,13 @@
    "shares": 32100,
    "cost": 6.530718,
    "last_price": 6.53
+  },
+  {
+   "code": "002388",
+   "name": "新亚制程",
+   "shares": 53600,
+   "cost": 5.080559,
+   "last_price": 5.08
   },
   {
    "code": "002397",
@@ -771,13 +764,6 @@
    "shares": 47900,
    "cost": 5.780636,
    "last_price": 5.78
-  },
-  {
-   "code": "002451",
-   "name": "摩恩电气",
-   "shares": 43300,
-   "cost": 6.510716,
-   "last_price": 6.51
   },
   {
    "code": "002476",
@@ -829,13 +815,6 @@
    "last_price": 7.68
   },
   {
-   "code": "002521",
-   "name": "齐峰新材",
-   "shares": 55100,
-   "cost": 5.120563,
-   "last_price": 5.12
-  },
-  {
    "code": "002524",
    "name": "光正眼科",
    "shares": 34100,
@@ -864,13 +843,6 @@
    "last_price": 4.09
   },
   {
-   "code": "002561",
-   "name": "徐家汇",
-   "shares": 40900,
-   "cost": 6.880757,
-   "last_price": 6.88
-  },
-  {
    "code": "002566",
    "name": "益盛药业",
    "shares": 23800,
@@ -883,6 +855,13 @@
    "shares": 41400,
    "cost": 5.890648,
    "last_price": 5.89
+  },
+  {
+   "code": "002575",
+   "name": "群兴玩具",
+   "shares": 67800,
+   "cost": 4.050445,
+   "last_price": 4.05
   },
   {
    "code": "002576",
@@ -941,13 +920,6 @@
    "last_price": 5.79
   },
   {
-   "code": "002660",
-   "name": "茂硕电源",
-   "shares": 28800,
-   "cost": 9.331026,
-   "last_price": 9.33
-  },
-  {
    "code": "002661",
    "name": "克明食品",
    "shares": 25200,
@@ -960,6 +932,13 @@
    "shares": 152300,
    "cost": 1.800198,
    "last_price": 1.8
+  },
+  {
+   "code": "002666",
+   "name": "德联集团",
+   "shares": 80000,
+   "cost": 3.380372,
+   "last_price": 3.38
   },
   {
    "code": "002671",
@@ -983,11 +962,11 @@
    "last_price": 6.02
   },
   {
-   "code": "002692",
-   "name": "远程股份",
-   "shares": 72700,
-   "cost": 3.750413,
-   "last_price": 3.75
+   "code": "002696",
+   "name": "百洋股份",
+   "shares": 36800,
+   "cost": 7.310804,
+   "last_price": 7.31
   },
   {
    "code": "002700",
@@ -997,18 +976,25 @@
    "last_price": 6.68
   },
   {
+   "code": "002702",
+   "name": "海欣食品",
+   "shares": 58900,
+   "cost": 4.610507,
+   "last_price": 4.61
+  },
+  {
+   "code": "002712",
+   "name": "思美传媒",
+   "shares": 63200,
+   "cost": 4.430487,
+   "last_price": 4.43
+  },
+  {
    "code": "002715",
    "name": "登云股份",
    "shares": 10800,
    "cost": 23.042534,
    "last_price": 23.04
-  },
-  {
-   "code": "002722",
-   "name": "物产金轮",
-   "shares": 22300,
-   "cost": 12.211343,
-   "last_price": 12.21
   },
   {
    "code": "002723",
@@ -1046,6 +1032,13 @@
    "last_price": 4.44
   },
   {
+   "code": "002748",
+   "name": "世龙实业",
+   "shares": 25100,
+   "cost": 10.801188,
+   "last_price": 10.8
+  },
+  {
    "code": "002753",
    "name": "永东股份",
    "shares": 34500,
@@ -1058,6 +1051,13 @@
    "shares": 5900,
    "cost": 26.502915,
    "last_price": 26.5
+  },
+  {
+   "code": "002762",
+   "name": "金发拉比",
+   "shares": 36000,
+   "cost": 7.550831,
+   "last_price": 7.55
   },
   {
    "code": "002767",
@@ -1109,6 +1109,13 @@
    "last_price": 6.42
   },
   {
+   "code": "002795",
+   "name": "永和智控",
+   "shares": 49000,
+   "cost": 5.660623,
+   "last_price": 5.66
+  },
+  {
    "code": "002799",
    "name": "环球印务",
    "shares": 29800,
@@ -1156,13 +1163,6 @@
    "shares": 15200,
    "cost": 13.521487,
    "last_price": 13.52
-  },
-  {
-   "code": "002826",
-   "name": "易明医药",
-   "shares": 18900,
-   "cost": 14.881637,
-   "last_price": 14.88
   },
   {
    "code": "002828",
@@ -1242,18 +1242,18 @@
    "last_price": 5.94
   },
   {
-   "code": "002868",
-   "name": "绿康生化",
-   "shares": 15600,
-   "cost": 17.941974,
-   "last_price": 17.94
-  },
-  {
    "code": "002869",
    "name": "金溢科技",
    "shares": 18700,
    "cost": 14.631609,
    "last_price": 14.63
+  },
+  {
+   "code": "002872",
+   "name": "天圣制药",
+   "shares": 38000,
+   "cost": 7.300803,
+   "last_price": 7.3
   },
   {
    "code": "002873",
@@ -1319,13 +1319,6 @@
    "last_price": 17.48
   },
   {
-   "code": "002908",
-   "name": "德生科技",
-   "shares": 43100,
-   "cost": 6.340697,
-   "last_price": 6.34
-  },
-  {
    "code": "002909",
    "name": "集泰股份",
    "shares": 44200,
@@ -1345,6 +1338,13 @@
    "shares": 14100,
    "cost": 20.402244,
    "last_price": 20.4
+  },
+  {
+   "code": "002933",
+   "name": "新兴装备",
+   "shares": 12400,
+   "cost": 22.302453,
+   "last_price": 22.3
   },
   {
    "code": "002942",
@@ -1387,6 +1387,13 @@
    "shares": 15600,
    "cost": 15.741731,
    "last_price": 15.74
+  },
+  {
+   "code": "002995",
+   "name": "天地在线",
+   "shares": 18400,
+   "cost": 15.351689,
+   "last_price": 15.35
   },
   {
    "code": "002998",
@@ -1459,13 +1466,6 @@
    "last_price": 21.25
   },
   {
-   "code": "003030",
-   "name": "祖名股份",
-   "shares": 12200,
-   "cost": 23.202552,
-   "last_price": 23.2
-  },
-  {
    "code": "003038",
    "name": "鑫铂股份",
    "shares": 20700,
@@ -1485,6 +1485,13 @@
    "shares": 18300,
    "cost": 6.510716,
    "last_price": 6.51
+  },
+  {
+   "code": "600052",
+   "name": "东望时代",
+   "shares": 86200,
+   "cost": 3.150347,
+   "last_price": 3.15
   },
   {
    "code": "600076",
@@ -1555,6 +1562,13 @@
    "shares": 8500,
    "cost": 12.341358,
    "last_price": 12.34
+  },
+  {
+   "code": "600212",
+   "name": "绿能慧充",
+   "shares": 72400,
+   "cost": 3.82042,
+   "last_price": 3.82
   },
   {
    "code": "600215",
@@ -1704,6 +1718,13 @@
    "last_price": 3.66
   },
   {
+   "code": "600512",
+   "name": "腾达建设",
+   "shares": 162400,
+   "cost": 1.630179,
+   "last_price": 1.63
+  },
+  {
    "code": "600533",
    "name": "栖霞建设",
    "shares": 78000,
@@ -1716,6 +1737,13 @@
    "shares": 49700,
    "cost": 5.260579,
    "last_price": 5.26
+  },
+  {
+   "code": "600539",
+   "name": "狮头股份",
+   "shares": 24700,
+   "cost": 10.801188,
+   "last_price": 10.8
   },
   {
    "code": "600540",
@@ -1765,6 +1793,20 @@
    "shares": 64600,
    "cost": 4.080449,
    "last_price": 4.08
+  },
+  {
+   "code": "600630",
+   "name": "龙头股份",
+   "shares": 44000,
+   "cost": 6.150677,
+   "last_price": 6.15
+  },
+  {
+   "code": "600653",
+   "name": "申华控股",
+   "shares": 200000,
+   "cost": 1.36015,
+   "last_price": 1.36
   },
   {
    "code": "600661",
@@ -1823,18 +1865,11 @@
    "last_price": 11.09
   },
   {
-   "code": "600712",
-   "name": "南宁百货",
-   "shares": 54300,
-   "cost": 5.400594,
-   "last_price": 5.4
-  },
-  {
-   "code": "600719",
-   "name": "大连热电",
-   "shares": 38900,
-   "cost": 7.500825,
-   "last_price": 7.5
+   "code": "600716",
+   "name": "凤凰股份",
+   "shares": 95700,
+   "cost": 2.850313,
+   "last_price": 2.85
   },
   {
    "code": "600749",
@@ -1872,11 +1907,11 @@
    "last_price": 6.94
   },
   {
-   "code": "600793",
-   "name": "宜宾纸业",
-   "shares": 19000,
-   "cost": 13.491484,
-   "last_price": 13.49
+   "code": "600802",
+   "name": "福建水泥",
+   "shares": 58200,
+   "cost": 4.690516,
+   "last_price": 4.69
   },
   {
    "code": "600807",
@@ -1898,6 +1933,13 @@
    "shares": 17500,
    "cost": 13.201452,
    "last_price": 13.2
+  },
+  {
+   "code": "600844",
+   "name": "金煤科技",
+   "shares": 109400,
+   "cost": 2.470272,
+   "last_price": 2.47
   },
   {
    "code": "600847",
@@ -1928,6 +1970,13 @@
    "last_price": 8.32
   },
   {
+   "code": "600892",
+   "name": "大晟文化",
+   "shares": 57400,
+   "cost": 4.990549,
+   "last_price": 4.99
+  },
+  {
    "code": "600992",
    "name": "贵绳股份",
    "shares": 27600,
@@ -1942,13 +1991,6 @@
    "last_price": 7.2
   },
   {
-   "code": "601616",
-   "name": "广电电气",
-   "shares": 84500,
-   "cost": 3.340367,
-   "last_price": 3.34
-  },
-  {
    "code": "601798",
    "name": "蓝科高新",
    "shares": 27700,
@@ -1961,13 +2003,6 @@
    "shares": 109400,
    "cost": 2.660293,
    "last_price": 2.66
-  },
-  {
-   "code": "603006",
-   "name": "联明股份",
-   "shares": 24700,
-   "cost": 10.501155,
-   "last_price": 10.5
   },
   {
    "code": "603017",
@@ -2005,32 +2040,11 @@
    "last_price": 24.49
   },
   {
-   "code": "603030",
-   "name": "全筑股份",
-   "shares": 122300,
-   "cost": 2.250248,
-   "last_price": 2.25
-  },
-  {
-   "code": "603036",
-   "name": "如通股份",
-   "shares": 20700,
-   "cost": 14.09155,
-   "last_price": 14.09
-  },
-  {
    "code": "603041",
    "name": "美思德",
    "shares": 6800,
    "cost": 15.581713,
    "last_price": 15.58
-  },
-  {
-   "code": "603042",
-   "name": "华脉科技",
-   "shares": 23500,
-   "cost": 11.711288,
-   "last_price": 11.71
   },
   {
    "code": "603059",
@@ -2117,11 +2131,18 @@
    "last_price": 15.56
   },
   {
-   "code": "603159",
-   "name": "上海亚虹",
-   "shares": 13200,
-   "cost": 22.382462,
-   "last_price": 22.38
+   "code": "603139",
+   "name": "康惠股份",
+   "shares": 10900,
+   "cost": 25.072758,
+   "last_price": 25.07
+  },
+  {
+   "code": "603161",
+   "name": "科华控股",
+   "shares": 24500,
+   "cost": 11.401254,
+   "last_price": 11.4
   },
   {
    "code": "603168",
@@ -2243,20 +2264,6 @@
    "last_price": 41.55
   },
   {
-   "code": "603289",
-   "name": "泰瑞机器",
-   "shares": 29500,
-   "cost": 9.661063,
-   "last_price": 9.66
-  },
-  {
-   "code": "603307",
-   "name": "扬州金泉",
-   "shares": 4700,
-   "cost": 32.703598,
-   "last_price": 32.7
-  },
-  {
    "code": "603320",
    "name": "迪贝电气",
    "shares": 13000,
@@ -2362,6 +2369,20 @@
    "last_price": 10.04
   },
   {
+   "code": "603559",
+   "name": "中通国脉",
+   "shares": 40600,
+   "cost": 6.880757,
+   "last_price": 6.88
+  },
+  {
+   "code": "603577",
+   "name": "汇金通",
+   "shares": 34900,
+   "cost": 7.830861,
+   "last_price": 7.83
+  },
+  {
    "code": "603578",
    "name": "三星新材",
    "shares": 29200,
@@ -2369,18 +2390,18 @@
    "last_price": 9.59
   },
   {
-   "code": "603579",
-   "name": "荣泰健康",
-   "shares": 19800,
-   "cost": 14.191561,
-   "last_price": 14.19
-  },
-  {
    "code": "603585",
    "name": "苏利股份",
    "shares": 16000,
    "cost": 18.842072,
    "last_price": 18.84
+  },
+  {
+   "code": "603586",
+   "name": "金麒麟",
+   "shares": 21000,
+   "cost": 12.91142,
+   "last_price": 12.91
   },
   {
    "code": "603602",
@@ -2418,11 +2439,25 @@
    "last_price": 6.55
   },
   {
+   "code": "603637",
+   "name": "镇海股份",
+   "shares": 26300,
+   "cost": 10.261129,
+   "last_price": 10.26
+  },
+  {
    "code": "603655",
    "name": "朗博科技",
    "shares": 10100,
    "cost": 29.503245,
    "last_price": 29.5
+  },
+  {
+   "code": "603668",
+   "name": "天马科技",
+   "shares": 52600,
+   "cost": 5.030553,
+   "last_price": 5.03
   },
   {
    "code": "603677",
@@ -2493,13 +2528,6 @@
    "shares": 22600,
    "cost": 12.681395,
    "last_price": 12.68
-  },
-  {
-   "code": "603788",
-   "name": "宁波高发",
-   "shares": 22000,
-   "cost": 12.741401,
-   "last_price": 12.74
   },
   {
    "code": "603797",
@@ -2614,13 +2642,6 @@
    "last_price": 4.72
   },
   {
-   "code": "603895",
-   "name": "天永智能",
-   "shares": 11500,
-   "cost": 21.762394,
-   "last_price": 21.76
-  },
-  {
    "code": "603896",
    "name": "寿仙谷",
    "shares": 18600,
@@ -2663,13 +2684,6 @@
    "last_price": 10.8
   },
   {
-   "code": "603949",
-   "name": "雪龙集团",
-   "shares": 20400,
-   "cost": 14.081549,
-   "last_price": 14.08
-  },
-  {
    "code": "603968",
    "name": "醋化股份",
    "shares": 14100,
@@ -2696,13 +2710,6 @@
    "shares": 31300,
    "cost": 5.930652,
    "last_price": 5.93
-  },
-  {
-   "code": "605003",
-   "name": "众望布艺",
-   "shares": 9600,
-   "cost": 30.473352,
-   "last_price": 30.47
   },
   {
    "code": "605033",
@@ -2768,13 +2775,6 @@
    "last_price": 15.01
   },
   {
-   "code": "605186",
-   "name": "健麾信息",
-   "shares": 13600,
-   "cost": 20.582264,
-   "last_price": 20.58
-  },
-  {
    "code": "605266",
    "name": "健之佳",
    "shares": 11700,
@@ -2803,912 +2803,5 @@
    "last_price": 41.68
   }
  ],
- "pending": {
-  "signal_date": "2026-12-18",
-  "exec_date": "2026-12-21",
-  "orders": [
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "000068",
-    "name": "华控赛格",
-    "shares": 99700,
-    "ref_price": 2.91,
-    "est_amount": 290127.0,
-    "est_fee": 176.98,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "000573",
-    "name": "粤宏远Ａ",
-    "shares": 49300,
-    "ref_price": 5.07,
-    "est_amount": 249951.0,
-    "est_fee": 152.47,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "000715",
-    "name": "中兴商业",
-    "shares": 43900,
-    "ref_price": 5.07,
-    "est_amount": 222573.0,
-    "est_fee": 135.77,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "000812",
-    "name": "陕西金叶",
-    "shares": 60700,
-    "ref_price": 3.9,
-    "est_amount": 236730.0,
-    "est_fee": 144.41,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "000820",
-    "name": "神雾节能",
-    "shares": 45100,
-    "ref_price": 1.95,
-    "est_amount": 87945.0,
-    "est_fee": 53.65,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "000910",
-    "name": "大亚圣象",
-    "shares": 53600,
-    "ref_price": 4.86,
-    "est_amount": 260496.0,
-    "est_fee": 158.9,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "000978",
-    "name": "桂林旅游",
-    "shares": 46100,
-    "ref_price": 6.36,
-    "est_amount": 293196.0,
-    "est_fee": 178.85,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "001230",
-    "name": "劲旅环境",
-    "shares": 18600,
-    "ref_price": 14.71,
-    "est_amount": 273606.0,
-    "est_fee": 166.9,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "001239",
-    "name": "永达股份",
-    "shares": 23600,
-    "ref_price": 11.07,
-    "est_amount": 261252.0,
-    "est_fee": 159.36,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "001259",
-    "name": "利仁科技",
-    "shares": 6900,
-    "ref_price": 36.18,
-    "est_amount": 249642.0,
-    "est_fee": 152.28,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "001367",
-    "name": "海森药业",
-    "shares": 15100,
-    "ref_price": 17.6,
-    "est_amount": 265760.0,
-    "est_fee": 162.11,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "001368",
-    "name": "通达创智",
-    "shares": 11900,
-    "ref_price": 23.5,
-    "est_amount": 279650.0,
-    "est_fee": 170.59,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "002186",
-    "name": "全 聚 德",
-    "shares": 29900,
-    "ref_price": 9.29,
-    "est_amount": 277771.0,
-    "est_fee": 169.44,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "002248",
-    "name": "华东数控",
-    "shares": 29000,
-    "ref_price": 10.37,
-    "est_amount": 300730.0,
-    "est_fee": 183.45,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "002451",
-    "name": "摩恩电气",
-    "shares": 43300,
-    "ref_price": 6.15,
-    "est_amount": 266295.0,
-    "est_fee": 162.44,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "002521",
-    "name": "齐峰新材",
-    "shares": 55100,
-    "ref_price": 4.8,
-    "est_amount": 264480.0,
-    "est_fee": 161.33,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "002561",
-    "name": "徐家汇",
-    "shares": 40900,
-    "ref_price": 6.46,
-    "est_amount": 264214.0,
-    "est_fee": 161.17,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "002660",
-    "name": "茂硕电源",
-    "shares": 28800,
-    "ref_price": 8.02,
-    "est_amount": 230976.0,
-    "est_fee": 140.9,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "002692",
-    "name": "远程股份",
-    "shares": 72700,
-    "ref_price": 3.93,
-    "est_amount": 285711.0,
-    "est_fee": 174.28,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "002722",
-    "name": "物产金轮",
-    "shares": 22300,
-    "ref_price": 11.97,
-    "est_amount": 266931.0,
-    "est_fee": 162.83,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "002826",
-    "name": "易明医药",
-    "shares": 18900,
-    "ref_price": 15.61,
-    "est_amount": 295029.0,
-    "est_fee": 179.97,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "002868",
-    "name": "绿康生化",
-    "shares": 15600,
-    "ref_price": 21.5,
-    "est_amount": 335400.0,
-    "est_fee": 204.59,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "002908",
-    "name": "德生科技",
-    "shares": 43100,
-    "ref_price": 6.37,
-    "est_amount": 274547.0,
-    "est_fee": 167.47,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "003030",
-    "name": "祖名股份",
-    "shares": 12200,
-    "ref_price": 25.71,
-    "est_amount": 313662.0,
-    "est_fee": 191.33,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "600712",
-    "name": "南宁百货",
-    "shares": 54300,
-    "ref_price": 5.1,
-    "est_amount": 276930.0,
-    "est_fee": 168.93,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "600719",
-    "name": "大连热电",
-    "shares": 38900,
-    "ref_price": 8.2,
-    "est_amount": 318980.0,
-    "est_fee": 194.58,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "600793",
-    "name": "宜宾纸业",
-    "shares": 19000,
-    "ref_price": 15.67,
-    "est_amount": 297730.0,
-    "est_fee": 181.62,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "601616",
-    "name": "广电电气",
-    "shares": 84500,
-    "ref_price": 3.43,
-    "est_amount": 289835.0,
-    "est_fee": 176.8,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "603006",
-    "name": "联明股份",
-    "shares": 24700,
-    "ref_price": 10.81,
-    "est_amount": 267007.0,
-    "est_fee": 162.87,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "603030",
-    "name": "全筑股份",
-    "shares": 122300,
-    "ref_price": 2.27,
-    "est_amount": 277621.0,
-    "est_fee": 169.35,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "603036",
-    "name": "如通股份",
-    "shares": 20700,
-    "ref_price": 13.47,
-    "est_amount": 278829.0,
-    "est_fee": 170.09,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "603042",
-    "name": "华脉科技",
-    "shares": 23500,
-    "ref_price": 12.12,
-    "est_amount": 284820.0,
-    "est_fee": 173.74,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "603159",
-    "name": "上海亚虹",
-    "shares": 13200,
-    "ref_price": 19.46,
-    "est_amount": 256872.0,
-    "est_fee": 156.69,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "603289",
-    "name": "泰瑞机器",
-    "shares": 29500,
-    "ref_price": 9.31,
-    "est_amount": 274645.0,
-    "est_fee": 167.53,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "603307",
-    "name": "扬州金泉",
-    "shares": 4700,
-    "ref_price": 28.83,
-    "est_amount": 135501.0,
-    "est_fee": 82.66,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "603579",
-    "name": "荣泰健康",
-    "shares": 19800,
-    "ref_price": 13.27,
-    "est_amount": 262746.0,
-    "est_fee": 160.28,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "603788",
-    "name": "宁波高发",
-    "shares": 22000,
-    "ref_price": 12.25,
-    "est_amount": 269500.0,
-    "est_fee": 164.4,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "603895",
-    "name": "天永智能",
-    "shares": 11500,
-    "ref_price": 24.6,
-    "est_amount": 282900.0,
-    "est_fee": 172.57,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "603949",
-    "name": "雪龙集团",
-    "shares": 20400,
-    "ref_price": 13.07,
-    "est_amount": 266628.0,
-    "est_fee": 162.64,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "605003",
-    "name": "众望布艺",
-    "shares": 9600,
-    "ref_price": 24.11,
-    "est_amount": 231456.0,
-    "est_fee": 141.19,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "SELL",
-    "code": "605186",
-    "name": "健麾信息",
-    "shares": 13600,
-    "ref_price": 19.56,
-    "est_amount": 266016.0,
-    "est_fee": 162.27,
-    "reason": "exit"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "600802",
-    "name": "福建水泥",
-    "shares": 58200,
-    "ref_price": 4.6,
-    "est_amount": 267720.0,
-    "est_fee": 29.45,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "002872",
-    "name": "天圣制药",
-    "shares": 38000,
-    "ref_price": 7.05,
-    "est_amount": 267900.0,
-    "est_fee": 29.47,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "002712",
-    "name": "思美传媒",
-    "shares": 63200,
-    "ref_price": 4.24,
-    "est_amount": 267968.0,
-    "est_fee": 29.48,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "000802",
-    "name": "北京文化",
-    "shares": 82400,
-    "ref_price": 3.25,
-    "est_amount": 267800.0,
-    "est_fee": 29.46,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "002269",
-    "name": "美邦服饰",
-    "shares": 288200,
-    "ref_price": 0.93,
-    "est_amount": 268026.0,
-    "est_fee": 29.48,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "002356",
-    "name": "鹏飞绿能",
-    "shares": 146400,
-    "ref_price": 1.83,
-    "est_amount": 267912.0,
-    "est_fee": 29.47,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "002795",
-    "name": "永和智控",
-    "shares": 49000,
-    "ref_price": 5.47,
-    "est_amount": 268030.0,
-    "est_fee": 29.48,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "603637",
-    "name": "镇海股份",
-    "shares": 26300,
-    "ref_price": 10.19,
-    "est_amount": 267997.0,
-    "est_fee": 29.48,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "603161",
-    "name": "科华控股",
-    "shares": 24500,
-    "ref_price": 10.93,
-    "est_amount": 267785.0,
-    "est_fee": 29.46,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "002355",
-    "name": "兴民智通",
-    "shares": 73200,
-    "ref_price": 3.66,
-    "est_amount": 267912.0,
-    "est_fee": 29.47,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "002021",
-    "name": "中捷资源",
-    "shares": 130100,
-    "ref_price": 2.06,
-    "est_amount": 268006.0,
-    "est_fee": 29.48,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "002066",
-    "name": "瑞泰科技",
-    "shares": 25500,
-    "ref_price": 10.49,
-    "est_amount": 267495.0,
-    "est_fee": 29.42,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "600844",
-    "name": "金煤科技",
-    "shares": 109400,
-    "ref_price": 2.45,
-    "est_amount": 268030.0,
-    "est_fee": 29.48,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "002575",
-    "name": "群兴玩具",
-    "shares": 67800,
-    "ref_price": 3.95,
-    "est_amount": 267810.0,
-    "est_fee": 29.46,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "600539",
-    "name": "狮头股份",
-    "shares": 24700,
-    "ref_price": 10.84,
-    "est_amount": 267748.0,
-    "est_fee": 29.45,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "603586",
-    "name": "金麒麟",
-    "shares": 21000,
-    "ref_price": 12.74,
-    "est_amount": 267540.0,
-    "est_fee": 29.43,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "002696",
-    "name": "百洋股份",
-    "shares": 36800,
-    "ref_price": 7.27,
-    "est_amount": 267536.0,
-    "est_fee": 29.43,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "002933",
-    "name": "新兴装备",
-    "shares": 12400,
-    "ref_price": 21.53,
-    "est_amount": 266972.0,
-    "est_fee": 29.37,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "002702",
-    "name": "海欣食品",
-    "shares": 58900,
-    "ref_price": 4.55,
-    "est_amount": 267995.0,
-    "est_fee": 29.48,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "002388",
-    "name": "新亚制程",
-    "shares": 53600,
-    "ref_price": 5.0,
-    "est_amount": 268000.0,
-    "est_fee": 29.48,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "002748",
-    "name": "世龙实业",
-    "shares": 25100,
-    "ref_price": 10.66,
-    "est_amount": 267566.0,
-    "est_fee": 29.43,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "002374",
-    "name": "中锐股份",
-    "shares": 113500,
-    "ref_price": 2.36,
-    "est_amount": 267860.0,
-    "est_fee": 29.46,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "001225",
-    "name": "和泰机电",
-    "shares": 9500,
-    "ref_price": 27.95,
-    "est_amount": 265525.0,
-    "est_fee": 29.21,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "603668",
-    "name": "天马科技",
-    "shares": 52600,
-    "ref_price": 5.09,
-    "est_amount": 267734.0,
-    "est_fee": 29.45,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "002995",
-    "name": "天地在线",
-    "shares": 18400,
-    "ref_price": 14.54,
-    "est_amount": 267536.0,
-    "est_fee": 29.43,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "001396",
-    "name": "誉帆科技",
-    "shares": 11000,
-    "ref_price": 24.16,
-    "est_amount": 265760.0,
-    "est_fee": 29.23,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "600630",
-    "name": "龙头股份",
-    "shares": 44000,
-    "ref_price": 6.08,
-    "est_amount": 267520.0,
-    "est_fee": 29.43,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "603577",
-    "name": "汇金通",
-    "shares": 34900,
-    "ref_price": 7.66,
-    "est_amount": 267334.0,
-    "est_fee": 29.41,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "600212",
-    "name": "绿能慧充",
-    "shares": 72400,
-    "ref_price": 3.7,
-    "est_amount": 267880.0,
-    "est_fee": 29.47,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "600653",
-    "name": "申华控股",
-    "shares": 200000,
-    "ref_price": 1.34,
-    "est_amount": 268000.0,
-    "est_fee": 29.48,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "603139",
-    "name": "康惠股份",
-    "shares": 10900,
-    "ref_price": 24.52,
-    "est_amount": 267268.0,
-    "est_fee": 29.4,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "600892",
-    "name": "大晟文化",
-    "shares": 57400,
-    "ref_price": 4.67,
-    "est_amount": 268058.0,
-    "est_fee": 29.49,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "600512",
-    "name": "腾达建设",
-    "shares": 162400,
-    "ref_price": 1.65,
-    "est_amount": 267960.0,
-    "est_fee": 29.48,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "600716",
-    "name": "凤凰股份",
-    "shares": 95700,
-    "ref_price": 2.8,
-    "est_amount": 267960.0,
-    "est_fee": 29.48,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "600052",
-    "name": "东望时代",
-    "shares": 86200,
-    "ref_price": 3.11,
-    "est_amount": 268082.0,
-    "est_fee": 29.49,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "002762",
-    "name": "金发拉比",
-    "shares": 36000,
-    "ref_price": 7.43,
-    "est_amount": 267480.0,
-    "est_fee": 29.42,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "000698",
-    "name": "沈阳化工",
-    "shares": 83200,
-    "ref_price": 3.22,
-    "est_amount": 267904.0,
-    "est_fee": 29.47,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "002666",
-    "name": "德联集团",
-    "shares": 80000,
-    "ref_price": 3.35,
-    "est_amount": 268000.0,
-    "est_fee": 29.48,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "603559",
-    "name": "中通国脉",
-    "shares": 40600,
-    "ref_price": 6.59,
-    "est_amount": 267554.0,
-    "est_fee": 29.43,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "001299",
-    "name": "美能能源",
-    "shares": 31800,
-    "ref_price": 8.42,
-    "est_amount": 267756.0,
-    "est_fee": 29.45,
-    "reason": "enter"
-   },
-   {
-    "signal_date": "2026-12-18",
-    "side": "BUY",
-    "code": "000554",
-    "name": "泰山石油",
-    "shares": 48300,
-    "ref_price": 5.55,
-    "est_amount": 268065.0,
-    "est_fee": 29.49,
-    "reason": "enter"
-   }
-  ]
- }
+ "pending": null
 }
