@@ -1,39 +1,39 @@
 {
  "code": "CNAMCSDEWI",
  "name": "中证微盘股日频等权指数",
- "trade_date": "2026-12-22",
- "point": 85876.200573,
- "prev_point": 85107.34929,
- "ret": 0.0090339,
- "cum_return": 84.87620057,
+ "trade_date": "2026-12-23",
+ "point": 83299.228405,
+ "prev_point": 85876.200573,
+ "ret": -0.03000799,
+ "cum_return": 82.29922841,
  "base_date": "2004-12-31",
  "data_start": "2004-12-31",
  "base_point": 1000.0,
  "components": 400,
- "eligible_count": 3049,
+ "eligible_count": 3046,
  "weight_mode": "equal",
  "rebalance": "daily",
- "border_mcap": 2662000000.0,
- "next_mcap": 2662000000.0,
+ "border_mcap": 2608000000.0,
+ "next_mcap": 2611000000.0,
  "skipped": {
-  "st": 375,
-  "halted": 67,
+  "st": 376,
+  "halted": 69,
   "new_listing": 2
  },
  "mode": "changes",
  "portfolio": {
-  "cash": 54001291.13,
-  "market_value": 111649766.0,
-  "total_asset": 165651057.13,
+  "cash": 54158291.47,
+  "market_value": 108315884.0,
+  "total_asset": 162474175.47,
   "holdings_count": 400,
-  "plan_orders": 26,
+  "plan_orders": 22,
   "plan_meta": {
    "mode": "changes",
-   "entries": 13,
-   "exits": 13,
-   "cash_after_est": 54125104.7
+   "entries": 11,
+   "exits": 11,
+   "cash_after_est": 54434642.18
   },
-  "executed_orders": 14
+  "executed_orders": 26
  },
  "scan": {
   "pages": 0,
@@ -44,20 +44,20 @@
  "http": {
   "requests": 9,
   "attempts": 9,
-  "bytes": 3288725,
-  "bytes_mb": 3.136,
+  "bytes": 3286822,
+  "bytes_mb": 3.135,
   "hosts": {
    "qt.gtimg.cn": {
     "requests": 5,
-    "bytes": 1696395
+    "bytes": 1694461
    },
    "push2his.eastmoney.com": {
     "requests": 1,
-    "bytes": 28084
+    "bytes": 28113
    },
    "query.sse.com.cn": {
     "requests": 1,
-    "bytes": 951494
+    "bytes": 951498
    },
    "www.cninfo.com.cn": {
     "requests": 1,
@@ -65,9 +65,9 @@
    },
    "82.push2.eastmoney.com": {
     "requests": 1,
-    "bytes": 18750
+    "bytes": 18748
    }
   }
  },
- "generated_at": "2026-12-22T23:17:26+0800"
+ "generated_at": "2026-12-23T23:10:24+0800"
 }
