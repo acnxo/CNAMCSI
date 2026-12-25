@@ -1,30 +1,30 @@
 {
  "base_date": "2004-12-31",
  "base_point": 1000.0,
- "as_of": "2026-12-24",
+ "as_of": "2026-12-25",
  "windows": {
   "All": {
    "title": "全时段",
    "begin": "2004-12-31",
-   "end": "2026-12-24",
+   "end": "2026-12-25",
    "rows": [
     {
      "label": "CNAMCSDEWI 日频",
      "begin": "2004-12-31",
-     "last": 82767.6386,
-     "return": 81.76763855,
-     "annualized": 0.23286176,
+     "last": 79100.7019,
+     "return": 78.10070192,
+     "annualized": 0.23016832,
      "max_drawdown": -0.69939371,
-     "drawdown_percentile": 0.628975
+     "drawdown_percentile": 0.687171
     },
     {
      "label": "CNAMCSWEWI 周频",
      "begin": "2004-12-31",
-     "last": 83632.6698,
-     "return": 82.63266976,
-     "annualized": 0.23346955,
+     "last": 79974.6061,
+     "return": 78.97460606,
+     "annualized": 0.23080909,
      "max_drawdown": -0.69686089,
-     "drawdown_percentile": 0.56952
+     "drawdown_percentile": 0.628104
     },
     {
      "label": "CNAMCSMEWI 月频",
@@ -38,54 +38,54 @@
     {
      "label": "国证2000",
      "begin": "2014-03-31",
-     "last": 2014.511,
-     "return": 1.01451104,
-     "annualized": 0.05860521,
+     "last": 1961.0033,
+     "return": 0.96100332,
+     "annualized": 0.05627173,
      "max_drawdown": -0.66750998,
-     "drawdown_percentile": 0.468367
+     "drawdown_percentile": 0.551146
     },
     {
      "label": "中证2000",
      "begin": "2023-08-11",
-     "last": 1089.9198,
-     "return": 0.08991979,
-     "annualized": 0.02691425,
+     "last": 1051.215,
+     "return": 0.05121498,
+     "annualized": 0.01550597,
      "max_drawdown": -0.37551455,
-     "drawdown_percentile": 0.970588
+     "drawdown_percentile": 0.990208
     },
     {
      "label": "中证全指",
      "begin": "2004-12-31",
-     "last": 4895.36,
-     "return": 3.89536,
-     "annualized": 0.07783339,
+     "last": 4817.3,
+     "return": 3.8173,
+     "annualized": 0.07700114,
      "max_drawdown": -0.71480471,
-     "drawdown_percentile": 0.500468
+     "drawdown_percentile": 0.546629
     }
    ]
   },
   "10Y": {
    "title": "最近十年",
    "begin": "2016-12-26",
-   "end": "2026-12-24",
+   "end": "2026-12-25",
    "rows": [
     {
      "label": "CNAMCSDEWI 日频",
      "begin": "2016-12-26",
-     "last": 2753.8176,
-     "return": 1.75381758,
-     "annualized": 0.11198046,
+     "last": 2631.8125,
+     "return": 1.63181248,
+     "annualized": 0.10666641,
      "max_drawdown": -0.53970621,
-     "drawdown_percentile": 0.643927
+     "drawdown_percentile": 0.698545
     },
     {
      "label": "CNAMCSWEWI 周频",
      "begin": "2016-12-26",
-     "last": 3208.3487,
-     "return": 2.20834873,
-     "annualized": 0.12992351,
+     "last": 3068.0167,
+     "return": 2.06801668,
+     "annualized": 0.12458576,
      "max_drawdown": -0.52076731,
-     "drawdown_percentile": 0.656406
+     "drawdown_percentile": 0.710187
     },
     {
      "label": "CNAMCSMEWI 月频",
@@ -99,115 +99,115 @@
     {
      "label": "国证2000",
      "begin": "2016-12-26",
-     "last": 893.4326,
-     "return": -0.10656736,
-     "annualized": -0.01162728,
+     "last": 869.702,
+     "return": -0.13029796,
+     "annualized": -0.01437909,
      "max_drawdown": -0.49913793,
-     "drawdown_percentile": 0.799753
+     "drawdown_percentile": 0.824547
     },
     {
      "label": "中证2000",
      "begin": "2023-08-11",
-     "last": 1089.9198,
-     "return": 0.08991979,
-     "annualized": 0.02691425,
+     "last": 1051.215,
+     "return": 0.05121498,
+     "annualized": 0.01550597,
      "max_drawdown": -0.37551455,
-     "drawdown_percentile": 0.970588
+     "drawdown_percentile": 0.990208
     },
     {
      "label": "中证全指",
      "begin": "2016-12-26",
-     "last": 1018.5489,
-     "return": 0.01854892,
-     "annualized": 0.00190857,
+     "last": 1002.3074,
+     "return": 0.00230743,
+     "annualized": 0.00023904,
      "max_drawdown": -0.39331456,
-     "drawdown_percentile": 0.88056
+     "drawdown_percentile": 0.899135
     }
    ]
   },
   "5Y": {
    "title": "最近五年",
-   "begin": "2021-12-24",
-   "end": "2026-12-24",
+   "begin": "2021-12-27",
+   "end": "2026-12-25",
    "rows": [
     {
      "label": "CNAMCSDEWI 日频",
-     "begin": "2021-12-24",
-     "last": 2569.266,
-     "return": 1.56926601,
-     "annualized": 0.22139485,
+     "begin": "2021-12-27",
+     "last": 2429.5035,
+     "return": 1.42950347,
+     "annualized": 0.2070011,
      "max_drawdown": -0.41078147,
-     "drawdown_percentile": 0.901515
+     "drawdown_percentile": 0.939394
     },
     {
      "label": "CNAMCSWEWI 周频",
-     "begin": "2021-12-24",
-     "last": 2784.0493,
-     "return": 1.78404927,
-     "annualized": 0.24235604,
+     "begin": "2021-12-27",
+     "last": 2634.1575,
+     "return": 1.63415753,
+     "annualized": 0.22786888,
      "max_drawdown": -0.40738766,
-     "drawdown_percentile": 0.89899
+     "drawdown_percentile": 0.929293
     },
     {
      "label": "CNAMCSMEWI 月频",
-     "begin": "2021-12-24",
-     "last": 2352.9743,
-     "return": 1.35297435,
-     "annualized": 0.19884101,
+     "begin": "2021-12-27",
+     "last": 2333.304,
+     "return": 1.33330399,
+     "annualized": 0.19689078,
      "max_drawdown": -0.4034693,
-     "drawdown_percentile": 0.902357
+     "drawdown_percentile": 0.902275
     },
     {
      "label": "国证2000",
-     "begin": "2021-12-24",
-     "last": 897.9455,
-     "return": -0.10205451,
-     "annualized": -0.02213321,
+     "begin": "2021-12-27",
+     "last": 871.4277,
+     "return": -0.12857233,
+     "annualized": -0.02820904,
      "max_drawdown": -0.42680426,
-     "drawdown_percentile": 0.919075
+     "drawdown_percentile": 0.933113
     },
     {
      "label": "中证2000",
      "begin": "2023-08-11",
-     "last": 1089.9198,
-     "return": 0.08991979,
-     "annualized": 0.02691425,
+     "last": 1051.215,
+     "return": 0.05121498,
+     "annualized": 0.01550597,
      "max_drawdown": -0.37551455,
-     "drawdown_percentile": 0.970588
+     "drawdown_percentile": 0.990208
     },
     {
      "label": "中证全指",
-     "begin": "2021-12-24",
-     "last": 830.1948,
-     "return": -0.16980518,
-     "annualized": -0.03795398,
+     "begin": "2021-12-27",
+     "last": 816.8847,
+     "return": -0.18311526,
+     "annualized": -0.04118151,
      "max_drawdown": -0.3858471,
-     "drawdown_percentile": 0.855491
+     "drawdown_percentile": 0.878613
     }
    ]
   },
   "3Y": {
    "title": "最近三年",
    "begin": "2023-12-25",
-   "end": "2026-12-24",
+   "end": "2026-12-25",
    "rows": [
     {
      "label": "CNAMCSDEWI 日频",
      "begin": "2023-12-25",
-     "last": 1598.192,
-     "return": 0.598192,
-     "annualized": 0.1827417,
+     "last": 1527.3857,
+     "return": 0.52738572,
+     "annualized": 0.16346115,
      "max_drawdown": -0.41078147,
-     "drawdown_percentile": 0.83357
+     "drawdown_percentile": 0.897727
     },
     {
      "label": "CNAMCSWEWI 周频",
      "begin": "2023-12-25",
-     "last": 1693.5433,
-     "return": 0.69354327,
-     "annualized": 0.20753207,
+     "last": 1619.4683,
+     "return": 0.61946828,
+     "annualized": 0.18806311,
      "max_drawdown": -0.40738766,
-     "drawdown_percentile": 0.829303
+     "drawdown_percentile": 0.880682
     },
     {
      "label": "CNAMCSMEWI 月频",
@@ -221,115 +221,115 @@
     {
      "label": "国证2000",
      "begin": "2023-12-25",
-     "last": 1096.4653,
-     "return": 0.09646535,
-     "annualized": 0.0324367,
+     "last": 1067.342,
+     "return": 0.06734197,
+     "annualized": 0.02281572,
      "max_drawdown": -0.3791675,
-     "drawdown_percentile": 0.982094
+     "drawdown_percentile": 0.991747
     },
     {
      "label": "中证2000",
      "begin": "2023-12-25",
-     "last": 1102.8044,
-     "return": 0.10280442,
-     "annualized": 0.03450181,
+     "last": 1063.6421,
+     "return": 0.06364206,
+     "annualized": 0.02158702,
      "max_drawdown": -0.37551455,
-     "drawdown_percentile": 0.980716
+     "drawdown_percentile": 0.993122
     },
     {
      "label": "中证全指",
      "begin": "2023-12-25",
-     "last": 1134.6192,
-     "return": 0.13461922,
-     "annualized": 0.04475077,
+     "last": 1116.5269,
+     "return": 0.11652691,
+     "annualized": 0.03889129,
      "max_drawdown": -0.30117379,
-     "drawdown_percentile": 0.990358
+     "drawdown_percentile": 0.993122
     }
    ]
   },
   "1Y": {
    "title": "最近一年",
-   "begin": "2025-12-24",
-   "end": "2026-12-24",
+   "begin": "2025-12-25",
+   "end": "2026-12-25",
    "rows": [
     {
      "label": "CNAMCSDEWI 日频",
-     "begin": "2025-12-24",
-     "last": 902.3217,
-     "return": -0.09767833,
-     "annualized": -0.11106808,
+     "begin": "2025-12-25",
+     "last": 854.1619,
+     "return": -0.14583809,
+     "annualized": -0.16520006,
      "max_drawdown": -0.26194229,
-     "drawdown_percentile": 0.949772
+     "drawdown_percentile": 0.986301
     },
     {
      "label": "CNAMCSWEWI 周频",
-     "begin": "2025-12-24",
-     "last": 914.5056,
-     "return": -0.08549441,
-     "annualized": -0.09730561,
+     "begin": "2025-12-25",
+     "last": 866.0302,
+     "return": -0.13396982,
+     "annualized": -0.15190028,
      "max_drawdown": -0.25583463,
-     "drawdown_percentile": 0.936073
+     "drawdown_percentile": 0.986301
     },
     {
      "label": "CNAMCSMEWI 月频",
-     "begin": "2025-12-24",
-     "last": 906.5221,
-     "return": -0.09347791,
-     "annualized": -0.10632649,
+     "begin": "2025-12-25",
+     "last": 898.0251,
+     "return": -0.10197491,
+     "annualized": -0.11641213,
      "max_drawdown": -0.2452405,
-     "drawdown_percentile": 0.968037
+     "drawdown_percentile": 0.96789
     },
     {
      "label": "国证2000",
-     "begin": "2025-12-24",
-     "last": 821.7175,
-     "return": -0.17828253,
-     "annualized": -0.18423683,
-     "max_drawdown": -0.37916751,
-     "drawdown_percentile": 0.946281
+     "begin": "2025-12-25",
+     "last": 790.5036,
+     "return": -0.20949636,
+     "annualized": -0.21634928,
+     "max_drawdown": -0.3791675,
+     "drawdown_percentile": 0.975207
     },
     {
      "label": "中证2000",
-     "begin": "2025-12-24",
-     "last": 811.8728,
-     "return": -0.18812722,
-     "annualized": -0.1943699,
+     "begin": "2025-12-25",
+     "last": 772.937,
+     "return": -0.22706303,
+     "annualized": -0.23440116,
      "max_drawdown": -0.37551455,
-     "drawdown_percentile": 0.950413
+     "drawdown_percentile": 0.979339
     },
     {
      "label": "中证全指",
-     "begin": "2025-12-24",
-     "last": 832.0263,
-     "return": -0.16797368,
-     "annualized": -0.17362117,
+     "begin": "2025-12-25",
+     "last": 813.9297,
+     "return": -0.18607028,
+     "annualized": -0.19225308,
      "max_drawdown": -0.30117379,
-     "drawdown_percentile": 0.971074
+     "drawdown_percentile": 0.979339
     }
    ]
   },
   "CSI2000": {
    "title": "中证2000 发布以来",
    "begin": "2023-08-11",
-   "end": "2026-12-24",
+   "end": "2026-12-25",
    "rows": [
     {
      "label": "CNAMCSDEWI 日频",
      "begin": "2023-08-11",
-     "last": 1784.3788,
-     "return": 0.78437885,
-     "annualized": 0.20175809,
+     "last": 1705.3237,
+     "return": 0.70532374,
+     "annualized": 0.18434545,
      "max_drawdown": -0.41078147,
-     "drawdown_percentile": 0.852459
+     "drawdown_percentile": 0.90932
     },
     {
      "label": "CNAMCSWEWI 周频",
      "begin": "2023-08-11",
-     "last": 1896.8701,
-     "return": 0.89687013,
-     "annualized": 0.22530349,
+     "last": 1813.9017,
+     "return": 0.8139017,
+     "annualized": 0.2077462,
      "max_drawdown": -0.40738766,
-     "drawdown_percentile": 0.848676
+     "drawdown_percentile": 0.894207
     },
     {
      "label": "CNAMCSMEWI 月频",
@@ -343,29 +343,29 @@
     {
      "label": "国证2000",
      "begin": "2023-08-11",
-     "last": 1036.9645,
-     "return": 0.03696447,
-     "annualized": 0.01125876,
+     "last": 1009.4215,
+     "return": 0.00942151,
+     "annualized": 0.00289306,
      "max_drawdown": -0.37916751,
-     "drawdown_percentile": 0.980392
+     "drawdown_percentile": 0.991432
     },
     {
      "label": "中证2000",
      "begin": "2023-08-11",
-     "last": 1089.9198,
-     "return": 0.08991979,
-     "annualized": 0.02691425,
+     "last": 1051.215,
+     "return": 0.05121498,
+     "annualized": 0.01550597,
      "max_drawdown": -0.37551455,
-     "drawdown_percentile": 0.970588
+     "drawdown_percentile": 0.990208
     },
     {
      "label": "中证全指",
      "begin": "2023-08-11",
-     "last": 1020.1685,
-     "return": 0.02016847,
-     "annualized": 0.00617798,
+     "last": 1003.9012,
+     "return": 0.00390115,
+     "annualized": 0.0012002,
      "max_drawdown": -0.30117379,
-     "drawdown_percentile": 0.991422
+     "drawdown_percentile": 0.99388
     }
    ]
   }
