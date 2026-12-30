@@ -1,11 +1,11 @@
 {
  "code": "CNAMCSMEWI",
  "name": "中证微盘股月频等权指数",
- "trade_date": "2026-12-29",
- "point": 45830.218814,
- "prev_point": 47667.172948,
- "ret": -0.03853709,
- "cum_return": 44.83021881,
+ "trade_date": "2026-12-30",
+ "point": 44754.309972,
+ "prev_point": 45830.218814,
+ "ret": -0.02347597,
+ "cum_return": 43.75430997,
  "base_date": "2004-12-31",
  "data_start": "2004-12-31",
  "base_point": 1000.0,
@@ -19,8 +19,8 @@
  "mode": "changes",
  "portfolio": {
   "cash": 21999292.99,
-  "market_value": 40898949.0,
-  "total_asset": 62898241.99,
+  "market_value": 39908513.0,
+  "total_asset": 61907805.99,
   "holdings_count": 400,
   "plan_orders": 0,
   "plan_meta": {},
@@ -30,35 +30,31 @@
   "pages": 0,
   "stock_list": "refreshed",
   "codes": 3500,
-  "scanned": 3493
+  "scanned": 3494
  },
  "http": {
-  "requests": 9,
-  "attempts": 9,
-  "bytes": 3287449,
-  "bytes_mb": 3.135,
+  "requests": 8,
+  "attempts": 12,
+  "bytes": 3270672,
+  "bytes_mb": 3.119,
   "hosts": {
    "qt.gtimg.cn": {
     "requests": 5,
-    "bytes": 1694806
+    "bytes": 1696737
    },
    "push2his.eastmoney.com": {
     "requests": 1,
-    "bytes": 28229
+    "bytes": 28258
    },
    "query.sse.com.cn": {
     "requests": 1,
-    "bytes": 951476
+    "bytes": 951479
    },
    "www.cninfo.com.cn": {
     "requests": 1,
     "bytes": 594198
-   },
-   "82.push2.eastmoney.com": {
-    "requests": 1,
-    "bytes": 18740
    }
   }
  },
- "generated_at": "2026-12-29T23:55:53+0800"
+ "generated_at": "2026-12-30T23:32:27+0800"
 }
