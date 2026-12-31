@@ -1,73 +1,73 @@
 {
  "code": "CNAMCSDEWI",
  "name": "中证微盘股日频等权指数",
- "trade_date": "2026-12-29",
- "point": 79323.041338,
- "prev_point": 79100.701921,
- "ret": 0.00281084,
- "cum_return": 78.32304134,
+ "trade_date": "2026-12-31",
+ "point": 78643.902841,
+ "prev_point": 79323.041338,
+ "ret": -0.00856168,
+ "cum_return": 77.64390284,
  "base_date": "2004-12-31",
  "data_start": "2004-12-31",
  "base_point": 1000.0,
  "components": 400,
- "eligible_count": 3046,
+ "eligible_count": 3048,
  "weight_mode": "equal",
  "rebalance": "daily",
- "border_mcap": 2483000000.0,
- "next_mcap": 2483000000.0,
+ "border_mcap": 2461000000.0,
+ "next_mcap": 2462000000.0,
  "skipped": {
   "halted": 69,
   "st": 376,
-  "new_listing": 2
+  "new_listing": 1
  },
  "mode": "changes",
  "portfolio": {
-  "cash": 54163312.73,
-  "market_value": 103198679.0,
-  "total_asset": 157361991.73,
-  "holdings_count": 400,
-  "plan_orders": 22,
+  "cash": 53593390.8,
+  "market_value": 102857185.0,
+  "total_asset": 156450575.8,
+  "holdings_count": 401,
+  "plan_orders": 33,
   "plan_meta": {
    "mode": "changes",
-   "entries": 11,
-   "exits": 11,
-   "cash_after_est": 53941332.43
+   "entries": 16,
+   "exits": 17,
+   "cash_after_est": 54141719.96
   },
-  "executed_orders": 24
+  "executed_orders": 21
  },
  "scan": {
   "pages": 0,
   "stock_list": "refreshed",
   "codes": 3500,
-  "scanned": 3493
+  "scanned": 3494
  },
  "http": {
   "requests": 9,
-  "attempts": 10,
-  "bytes": 3287449,
-  "bytes_mb": 3.135,
+  "attempts": 9,
+  "bytes": 3285293,
+  "bytes_mb": 3.133,
   "hosts": {
    "qt.gtimg.cn": {
     "requests": 5,
-    "bytes": 1694806
+    "bytes": 1699636
    },
    "push2his.eastmoney.com": {
     "requests": 1,
-    "bytes": 28229
+    "bytes": 21269
    },
    "query.sse.com.cn": {
     "requests": 1,
-    "bytes": 951476
+    "bytes": 951465
    },
    "www.cninfo.com.cn": {
     "requests": 1,
     "bytes": 594198
    },
-   "1.push2.eastmoney.com": {
+   "82.push2.eastmoney.com": {
     "requests": 1,
-    "bytes": 18740
+    "bytes": 18725
    }
   }
  },
- "generated_at": "2026-12-29T23:57:23+0800"
+ "generated_at": "2026-12-31T23:42:02+0800"
 }
